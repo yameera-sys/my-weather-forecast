@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY WEATHER</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="styles.css">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="4" fill="#FFB84D"/>
+        <g stroke="#FFB84D" stroke-width="1.2">
+          <path d="M12 1v3" />
+          <path d="M12 20v3" />
+          <path d="M4.2 4.2l2.1 2.1" />
+          <path d="M17.7 17.7l2.1 2.1" />
+          <path d="M1 12h3" />
+          <path d="M20 12h3" />
+          <path d="M4.2 19.8l2.1-2.1" />
+          <path d="M17.7 6.3l2.1-2.1" />
+        </g>
+      </svg>
+      <h1>My Weather Now</h1>
+    </div>
+    <button class="units-btn">Units ▾</button>
+  </header>
+
+  <main>
+    <h2 class="heading">How's the sky looking today?</h2>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for a place...">
+      <button>Search</button>
+    </div>
+
+    <section class="weather-card">
+      <div class="weather-main">
+        <div class="location">
+          <h3>Abuja, Nigeria</h3>
+          <p>Monday, Nov 10, 2025</p>
+        </div>
+        <div class="temp-display">
+          <span class="icon">☀️</span>
+          <span class="temp">20°</span>
+        </div>
+      </div>
+
+      <div class="weather-stats">
+        <div class="stat"><p>Feels Like</p><h4>16°</h4></div>
+        <div class="stat"><p>Humidity</p><h4>42%</h4></div>
+        <div class="stat"><p>Wind</p><h4>12 km/h</h4></div>
+        <div class="stat"><p>Precipitation</p><h4>0 mm</h4></div>
+      </div>
+    </section>
+
+    <section class="daily-forecast">
+      <h3>Daily Forecast</h3>
+      <div class="forecast-grid">
+        <div class="day"><p>Mon</p><span>🌧️</span><small>22° / 15°</small></div>
+        <div class="day"><p>Tue</p><span>🌤️</span><small>24° / 16°</small></div>
+        <div class="day"><p>Wed</p><span>☀️</span><small>26° / 17°</small></div>
+        <div class="day"><p>Thu</p><span>⛅</span><small>25° / 18°</small></div>
+        <div class="day"><p>Fri</p><span>🌦️</span><small>23° / 16°</small></div>
+        <div class="day"><p>Sat</p><span>☁️</span><small>21° / 15°</small></div>
+        <div class="day"><p>Sun</p><span>☀️</span><small>20° / 14°</small></div>
+      </div>
+    </section>
+
+    <section>
+        <footer class="footer">
+    <p>© 2025 MyWeatherNow. Built with ☀️ by <strong>Ameera.Y</strong>.</p>
+    <div class="socials">
+      <a href="#" title="Twitter">🐦</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="GitHub">💻</a>
+    </div>
+  </footer>
+    </section>
+
+</body>
+</html>
